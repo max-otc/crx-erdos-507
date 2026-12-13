@@ -24,7 +24,7 @@ Here η = 2/E, E = 15(3029k + 1) + 1, k = `OAI.Problem355.heilbronnK`; η is exp
 
 Each file also sets `autoImplicit false` and `backward.isDefEq.respectTransparency false`; the option is true from the end of `TypedFixedFiberCount` (Base4) on. Base4 to Base6 raise `maxHeartbeats` to 1250000 and `synthInstance.maxHeartbeats` to 120000.
 
-**Credit.** The lower bound α(n) ≫ n^(-2+η) and its Lean construction are OpenAI's. Komlós, Pintz and Szemerédi (1982) proved α(n) ≫ log n / n². The Lean here connects OpenAI's construction to the formal-conjectures statements.
+**Credit.** The lower bound α(n) ≫ n^(-2+η) and its Lean construction are OpenAI's. Komlós, Pintz and Szemerédi (1982) proved α(n) ≫ log n / n². The Lean here connects OpenAI's construction to the formal-conjectures statements. Palomar entry PALOMAR-2026-12-04-000088 (ChironTheCentaur/formal-conjectures-proofs, 4 Dec 2026) proves two other #507 variants, `erdos_507.variants.upper_trivial` and `erdos_507.variants.lower_erdos`.
 
 **Build.** Lean v4.35.0-rc2, Mathlib `065356127b1d`: `lake exe cache get && lake build`.
 
